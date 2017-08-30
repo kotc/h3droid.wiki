@@ -1,6 +1,6 @@
 **Screens**
 
-**Touch screen**
+**Screens with touch**
 
 **Remote displays (i2c)**
 
