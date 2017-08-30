@@ -1,0 +1,6 @@
+[How it Looks](https://h3droid.com/howitlooks)
+[H3ii](https://h3droid.com/h3ii)
+[H3resc](https://h3droid.com/h3resc)
+[FAQ](https://h3droid.com/faq)
+[Download](https://h3droid.com/download)
+[chat-with-us](https://h3droid.com/chat-with-us)
