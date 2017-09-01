@@ -11,21 +11,21 @@ nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native r
 
 ***
 **Screens with touch**
-***
+
 nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native resolutions.
 
 [wip] need subsections.
 
 ***
 **Remote displays (i2c)**
-***
+
 
 [wip] need subsection.
 
 
 ***
 **Gps Modules**
-***
+
 
 common GPS modules all use UART, so goresc / edit fex menu and locate [uart1] section and make it contains both:
 uart_used = 1
@@ -36,7 +36,7 @@ and let h3resc recompile fex, then reboot to H3Droid. cross pin tx <-> rx and rx
 
 ***
 **Sensors**
-***
+
 [wip] need subsections
 
 
