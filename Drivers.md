@@ -17,7 +17,7 @@ nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native r
 [wip] need subsections.
 
 ***
-**Remote displays (i2c)**
+**Remote displays (i2c/uart)**
 
 
 [wip] need subsection.
