@@ -44,6 +44,18 @@ uart_type = 2
 and let h3resc recompile fex, then reboot to H3Droid. cross pin tx <-> rx and rx <-> tx , gnd <-> gnd, gps should speak on /dev/ttyS1 at 9600 bauds rate.
 
 ***
+**Remotes**
+
+IR remotes with NEC protocol.
+
+***
+**Gamepads**
+
+HID gamepads (usb/wireless with hid dongle).
+
+
+
+***
 **Sensors**
 
 [wip] need subsections
