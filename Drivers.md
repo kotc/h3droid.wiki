@@ -1,6 +1,6 @@
 **Wifi dongles (Tested ones, but most dongle will work so don't focus on that)**
 * 8188eu  (TL-WN725N)
-* 8192cu (TL-WN822N)
+* 8192cu (TL-WN822N, WG111v3)
 
 
 ***
@@ -15,6 +15,13 @@ nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native r
 nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native resolutions.
 
 [wip] need subsections.
+
+***
+**Framebuffer displays (SPI/i2c)**
+
+[wip] need subsection.
+
+
 
 ***
 **Remote displays (i2c/uart)**
