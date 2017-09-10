@@ -21,6 +21,8 @@ nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native r
 ***
 **Framebuffer displays (SPI/i2c)**
 
+SH1106  
+
 [wip] need subsection.
 
 
