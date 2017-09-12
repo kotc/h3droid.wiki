@@ -9,7 +9,9 @@ M8N works with great accuracy :
      aliexpress.com/item/OCDAY-1-pc-Ublox-GPS-Module-NEO-M8N-GPS-Flight-Controller-with-On-board-Compass-PX4/32826692581.html
 
 The setup program is free, it works fine on windows.
---------------------
+
+---
+
 run the setup program, menu -> View -> Configuration View
 
 Do not forget to check if the data is changing (at the bottom left click the lock icon) and in the CFG -> Save clutch select.
@@ -30,7 +32,7 @@ And some "not sharpened" systems do not have time to process data so quickly.
 
 
 Configure H3Droid ( adb / uart / root shell ) :
-----------
+---
 
 type: goresc to reboot and edit fex menu
 
@@ -51,7 +53,7 @@ test with :
 
 `cat /dev/ttyS1`
 
---------------------
+---
 
 you will see how the data of this type will go (x = N or P)
 
@@ -69,21 +71,28 @@ stty -F / dev / ttyS1 -echo
 busybox chmod 755 /dev/ttyS1
 ```
 
+Then everything is ok. 
+---
 
---------------------
-then everything is ok. 
 The data goes, but the system still does not understand them.
+
 For that you can use a mock gps app  such as "GNSS Commander"
---------------------
-https://play.google.com/store/apps/details?id=de.pilablu.gnsscommander&hl=en
---------------------
+
+---
+
 from the license refuse it for the NTRIP server, agree to include the location.
+
 in the program settings, select GPS Data-> GPS input-> USB
+
 further additional settings
+
 1 -> USB Device -> Silicon labs (I just chose this and that's it)
+
 2 -> Baudrate -> 9600 / 115200 depends on your choice earlier on the gps chipset.
---------------------
+
+---
 Reboot, agree (or not) to make GNSS by default, and basically everything.
-Collapse GNSS and launch your navigation application. ready.
+
+Collapse GNSS and launch your navigation application. Ready to go.
 
 
