@@ -1,11 +1,13 @@
 Thank to dyrman ( russian version with UART SiL : https://pastebin.com/raw/WbrULAb1 )
 
-Type and model of GPS in principle are not important, common GPS modules all use UART data transmission
+Type and model of GPS in principle are not important.
+Common GPS modules all use UART data transmission
 
 The main thing is that the data in given in the format of GPGGA or GNGGA:
   http://aprs.gids.nl/nmea/
 
-Hardware used in example
+Hardware used in example :
+---
 
 on board UART1 
 
@@ -55,21 +57,24 @@ uart_type = 2
 
 type : `Ctrl+O Ctrl+X`
 
-and let h3resc recompile fex, then reboot to H3Droid. cross pin tx <-> rx and rx <-> tx , gnd <-> gnd, gps should speak on /dev/ttyS1 at 9600 bauds rate.
-test with :
+Let h3resc recompile fex, then reboot to H3Droid. cross pin tx <-> rx and rx <-> tx , gnd <-> gnd
+
+Now should speak on /dev/ttyS1 at 9600 bauds rate by default.
+
+Test with :
 
 `cat /dev/ttyS1`
 
 ---
 
-you will see how the data of this type will go (x = N or P)
+you will see how the data of this type will go (? = N or P)
 
 ```
-GPGGA ,,,,,,, 0,0,0,, 0 ,,, 0
-GxGGA, 123519.4807.038, N, 01131.000, E, 1.08.0.9.545.4, M, 46.9, M ,, * 47
+G?GGA ,,,,,,, 0,0,0,, 0 ,,, 0
+G?GGA, 123519.4807.038, N, 01131.000, E, 1.08.0.9.545.4, M, 46.9, M ,, * 47
 ```
 
-type: Ctrl+C to stop
+Type: `Ctrl+C` to stop
 
 Then add those liens to /data/rc.local to make it permanent:
 
