@@ -1,4 +1,4 @@
-Thank to dyrman ( russian version : https://pastebin.com/raw/WbrULAb1 )
+Thank to dyrman ( russian version with UART SiL : https://pastebin.com/raw/WbrULAb1 )
 
 Type and model of GPS in principle are not important, common GPS modules all use UART data transmission
 
@@ -7,7 +7,9 @@ The main thing is that the data in given in the format of GPGGA or GNGGA:
 
 Hardware used in example
 
-M8N works with great accuracy
+on board UART1 
+
+a M8N that works with great accuracy
 
 aliexpress.com/item/OCDAY-1-pc-Ublox-GPS-Module-NEO-M8N-GPS-Flight-Controller-with-On-board-Compass-PX4/32826692581.html
 
