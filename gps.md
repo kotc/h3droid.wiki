@@ -2,17 +2,20 @@ Thank to dyrman ( russian version : https://pastebin.com/raw/WbrULAb1 )
 
 Type and model of GPS in principle are not important, common GPS modules all use UART data transmission
 
-The main thing is that the data in given in the format of GPGGA or GNGGA , http://aprs.gids.nl/nmea/
+The main thing is that the data in given in the format of GPGGA or GNGGA:
+  http://aprs.gids.nl/nmea/
 
 Hardware used in example : 
 M8N works with great accuracy :
      aliexpress.com/item/OCDAY-1-pc-Ublox-GPS-Module-NEO-M8N-GPS-Flight-Controller-with-On-board-Compass-PX4/32826692581.html
 
-The setup program is free, it works fine on windows.
+The setup program is free, and works fine on windows with an uart TTL adapter ( which you should always have around ).
 
 ---
 
-run the setup program, menu -> View -> Configuration View
+Run the setup program
+
+Launch it, then menu -> View -> Configuration View
 
 Do not forget to check if the data is changing (at the bottom left click the lock icon) and in the CFG -> Save clutch select.
 
