@@ -11,35 +11,48 @@ M8N works with great accuracy :
 The setup program is free, it works fine on windows.
 --------------------
 run the setup program, menu -> View -> Configuration View
+
 Do not forget to check if the data is changing (at the bottom left click the lock icon) and in the CFG -> Save clutch select.
+
 in the settings you need to change the reception from satellites (GNSS), turn GPS.SBAS.Galileo.GLONASS off the rest.
+
 in messages (MSG), only include F0-00 NMEA GxGGA I2C, the rest is disabled, no other data is needed.
+
 Also configure the update rate of the port (PRT) it is even better to configure the first ... 9600 may be not enough you can change it later to 115200.
 
 In the Update (RATE), update the Measurement Period - 400ms.
+
 The maximum data refresh rate for the M8N is 10Hz.
+
 But for us this speed is not needed.
+
 And some "not sharpened" systems do not have time to process data so quickly.
-We save, and if everything is done correctly then the LED on cp2102 will start flashing faster.
-This should be preserved when connected to any other power source.
 
 
 Configure H3Droid ( adb / uart / root shell ) :
+----------
+
 type: goresc to reboot and edit fex menu
 
 locate [uart1] section and make sure it contains at least those lines :
+
+```
 uart_used = 1
+
 uart_type = 2
+```
 
 (type 2 means tx/rx only software control without rts/cts pins )
 
-type : Ctrl+O Ctrl+X
+type : `Ctrl+O Ctrl+X`
+
 and let h3resc recompile fex, then reboot to H3Droid. cross pin tx <-> rx and rx <-> tx , gnd <-> gnd, gps should speak on /dev/ttyS1 at 9600 bauds rate.
 test with :
 
-cat /dev/ttyS1
+`cat /dev/ttyS1`
 
 --------------------
+
 you will see how the data of this type will go (x = N or P)
 
 ```
@@ -58,8 +71,9 @@ busybox chmod 755 /dev/ttyS1
 
 
 --------------------
-then everything is super. and the data goes, but the system still does not understand them.
-For this there is such a super program "GNSS Commander"
+then everything is ok. 
+The data goes, but the system still does not understand them.
+For that you can use a mock gps app  such as "GNSS Commander"
 --------------------
 https://play.google.com/store/apps/details?id=de.pilablu.gnsscommander&hl=en
 --------------------
