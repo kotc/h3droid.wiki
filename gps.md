@@ -9,7 +9,7 @@ Hardware used in example
 
 M8N works with great accuracy
 
-     aliexpress.com/item/OCDAY-1-pc-Ublox-GPS-Module-NEO-M8N-GPS-Flight-Controller-with-On-board-Compass-PX4/32826692581.html
+aliexpress.com/item/OCDAY-1-pc-Ublox-GPS-Module-NEO-M8N-GPS-Flight-Controller-with-On-board-Compass-PX4/32826692581.html
 
 The setup program is free, and works fine on windows with an uart TTL adapter ( which you should always have around ).
 
