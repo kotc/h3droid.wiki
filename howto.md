@@ -1,6 +1,6 @@
-How connect adb from network ( insecure do this at home only ! )
+How connect adb from network 
 --
-easy:
+easy ( but vey insecure do this at home only ! ) :
 * setprop service.adb.tcp.port 5555
 * stop adbd
 * start
