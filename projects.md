@@ -1,0 +1,7 @@
+Building a reliable power supply :
+--
+
+1 ) you can use 6-12 volts 3A or more power source and chainload a TK1210 module ~ $4. You get current limiting for free, digital volmeter and ampmeter.
+
+2 ) use an ATX PC power supply and short  green wire to ground to force start, use 5 volts ( red wires ) directly.
+
