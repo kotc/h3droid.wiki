@@ -10,6 +10,8 @@ Not working: WG111v3
 
 nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native resolutions.
 
+[WIP 7" screens](screen_7p)
+
 
 ***
 **Screens with touch**
