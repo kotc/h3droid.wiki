@@ -1,4 +1,4 @@
-# This kind works out of the box, touch module is an eGalax ( usbtouchscreen.ko ):
+This kind works out of the box, touch module is an eGalax ( usbtouchscreen.ko )
 ***
 
 
