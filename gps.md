@@ -76,10 +76,10 @@ G?GGA, 123519.4807.038, N, 01131.000, E, 1.08.0.9.545.4, M, 46.9, M ,, * 47
 
 Type: `Ctrl+C` to stop
 
-Then add those liens to /data/rc.local to make it permanent:
+Then add those lines to /data/rc.local to make it permanent:
 
 ```
-stty -F / dev / ttyS1 -echo
+stty -F /dev/ttyS1 -echo
 busybox chmod 755 /dev/ttyS1
 ```
 
