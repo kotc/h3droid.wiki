@@ -8,7 +8,7 @@ pro:
 * multiple inputs and a remote to switch them, so nice to have on the bench.
 
 con:
-* 12volts 3A , ~36 watts !!!!
+* 12volts .7A , lot of watts !!!!
 
 
 
