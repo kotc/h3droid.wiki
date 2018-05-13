@@ -17,7 +17,8 @@ Board lifecycle:
 sleep: input keyevent --shortpress KEYCODE_POWER
 
 
-wake: (unsure to check with no_console_suspend=1 ) input keyevent --shortpress KEYCODE_POWER
+wake: ISR on  gpio_power_key.key_io 
+( no_console_suspend=1 won't help )
 
 
   
