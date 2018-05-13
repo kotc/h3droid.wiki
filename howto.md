@@ -38,6 +38,8 @@ wake: h3fakeoff specific implementation.
 
 
 Fix I2C display bus error ( pink screen ):
+--
+
 ```
 #!/system/bin/sh
 
