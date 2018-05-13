@@ -43,8 +43,6 @@ Fix I2C display bus error ( pink screen ):
 ```
 #!/system/bin/sh
 
-dumpsys input_method | grep  "mSystemReady="
-
 while true
 do
     if dumpsys power 2>/dev/null|grep -q "mSystemReady=true"
