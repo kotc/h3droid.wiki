@@ -12,34 +12,25 @@ now on workstation you can "adb connect 192.168.x.x" the ip of your H3Droid boar
 Board lifecycle:
 --
 
-"green sleep" 
+* green sleep
+
+sleep: input keyevent --shortpress KEYCODE_POWER
 
 
-sleep:
-
- input keyevent --shortpress KEYCODE_POWER
-
-
-wake:
-
- input keyevent --shortpress KEYCODE_POWER
+wake: input keyevent --shortpress KEYCODE_POWER
 
 
   
-"blue sleep"
+* blue sleep
 
 
-sleep:
+sleep:  input keyevent --longpress KEYCODE_POWER
 
-  input keyevent --longpress KEYCODE_POWER
-
-wake:
-
-  ISR on  gpio_power_key.key_io
+wake:  ISR on  gpio_power_key.key_io
 
 
-"poweroff":
-sleep:
-  h3fakeoff with parameters.
-wake:
-  h3fakeoff specific implementation.
+* poweroff
+
+sleep: h3fakeoff with parameters.
+
+wake: h3fakeoff specific implementation.
