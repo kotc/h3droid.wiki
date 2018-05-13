@@ -13,16 +13,30 @@ Board lifecycle:
 --
 
 "green sleep" 
+
+
 sleep:
+
  input keyevent --shortpress KEYCODE_POWER
+
+
 wake:
+
  input keyevent --shortpress KEYCODE_POWER
+
+
   
 "blue sleep"
+
+
 sleep:
+
   input keyevent --longpress KEYCODE_POWER
+
 wake:
+
   ISR on  gpio_power_key.key_io
+
 
 "poweroff":
 sleep:
