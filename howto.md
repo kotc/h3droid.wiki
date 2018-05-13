@@ -17,7 +17,7 @@ Board lifecycle:
 sleep: input keyevent --shortpress KEYCODE_POWER
 
 
-wake: (unsure to check with no_console_supsend=1 ) input keyevent --shortpress KEYCODE_POWER
+wake: (unsure to check with no_console_suspend=1 ) input keyevent --shortpress KEYCODE_POWER
 
 
   
