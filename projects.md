@@ -6,3 +6,8 @@ Building a reliable power supply :
 2 ) use an ATX PC power supply and short  green wire to ground to force start, use 5 volts ( red wires ) directly.
 ( need another short from brown cable to an orange cable on 24 pins PSU ).
 But have a look to http://web2.murraystate.edu/andy.batts/ps/powersupply.htm before doing that
+
+
+Car computer with arduino power control:
+--
+http://www.orangepi.org/orangepibbsen/forum.php?mod=viewthread&tid=3580
