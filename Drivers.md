@@ -19,6 +19,7 @@ nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native r
 nothing perfect under 720p / pc monitor found yet. try to stick to 16/9 native resolutions.
 
 [wip] need subsections.
+[touchscreen](touchscreen)
 
 ***
 **Framebuffer displays (SPI/i2c)**
