@@ -1,4 +1,4 @@
-# how to enable touchscreen on you h3droid  
+# how to enable touchscreen on your h3droid  
 1/ first determine what kind of device you have (usb or i2c/spi)  
 2/ if it's usb, check lists below to determine driver  
 3/ add following line to /data/rc.local to be executed on every boot: modprobe yourdriver, for example: modprobe usbtouchscreen or modprobe hid-multitouch  
