@@ -1,4 +1,4 @@
-Thank to dyrman for initial work (russian version with UART SiL: https://pastebin.com/raw/WbrULAb1 )  
+Thank to **dyrman** for initial work, russian version with UART SiL: https://pastebin.com/raw/WbrULAb1  
   
 **Note #1: as of 1.3.4 there is support for gps in h3droid. You will have to edit /system/build.prop and modify which device node it should look for.**  
   
