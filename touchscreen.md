@@ -4,6 +4,7 @@
 3/ add following line to /data/rc.local to be executed on every boot: modprobe yourdriver, for example: modprobe usbtouchscreen or modprobe hid-multitouch  
 4/ if you device is of resistive type it might require calibration and additional parameters on above command. example for usbtouchscreen module is further down this page  
 5/ i2c/spi touch is for more advanced users and you should choose usb one if you can
+6/ if you have any troubles, feel free to join us on irc and we will try helping you  
   
 # module name "usbtouchscreen"  
 ## works with usb device ids:  
