@@ -77,7 +77,7 @@ egalax_mt_pkt_len : def: 25, might be 23 or 22 too (int)
 093A:8002  
 093A:8003  
 0DFC:0003  
-0EEF:0005  
+0EEF:0005 <-- doesnt work with "hid-multitouch", use "usbtouchscreen"  
 0EEF:480D  
 0EEF:480E  
 0EEF:7207  
