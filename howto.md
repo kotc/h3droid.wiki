@@ -39,7 +39,9 @@ wake: h3fakeoff specific implementation.
 
 Fix I2C display bus error ( pink screen ):
 --
-
+  
+** Note: as of h3droid 1.3.5 the bug is fixed and following unnecessary. **  
+  
 ```
 #!/system/bin/sh
 
