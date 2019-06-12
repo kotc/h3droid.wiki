@@ -2,7 +2,7 @@ Thank to dyrman for initial work (russian version with UART SiL: https://pastebi
   
 **Note #1: as of 1.3.4 there is support for gps in h3droid. You will have to edit /system/build.prop and modify which device node it should look for.**  
   
-**Note #2: you might still need to use windows app to enable GxGGN messages on your device.**  
+**Note #2: you might still need to use windows app to enable GxGGA messages on your device.**  
 
 Type and model of GPS in principle are not important.
 Common GPS modules all use UART data transmission
