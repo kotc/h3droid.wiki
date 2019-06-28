@@ -143,3 +143,70 @@ If you need to calibrate it, you can try following procedure:
 5/ adjust xoffset and yoffset (default is 0)  
 6/ add final line to /data/rc.local (modprobe usbtouchscreen xscale=... etc) to enable TS on every boot  
 7/ report your failure/success to #h3droid on irc.freenode.com and optionally send us some beer!  
+
+# user provided goodix gt911 i2c touchscreen example:
+How to connect GT911 Goodix touchscreen to OrangePi with H3Droid
+
+You need:
+
+1. Touchscreen Goodix GT911
+2. OrangePi
+3. H3Droid
+
+First stage is correct connection touchscreen to OrangePi. Pinout:
+
+OrangePi:          Goodix GT911:
+1 3.3V              VCCa
+3 PA12              SDA
+5 PA11              SDL
+7 PA06              RST
+9 GND               GND
+11 PA01             INT
+
+Additional information: https://linux-sunxi.org/Touchscreen
+
+Second stage - configure FEX (script.bin), please load you H3Droid to H3resc (long press on 'restart' in power menu) and choose "edit fex" mode. Next add/edit those lines to end of fex file:
+
+[ctp_para]
+ctp_used = 1
+ctp_twi_id = 0
+ctp_name = "Goodix-TS"
+ctp_twi_addr = 0x14
+
+ctp1_used = 1
+ctp1_twi_id = 0
+ctp1_name = "Goodix-TS"
+ctp1_twi_addr = 0x5d
+
+ctp_screen_max_x = 1024                                             #X Settings
+ctp_screen_max_y = 600                                              #Y Settings
+ctp_revert_x_flag = 0                                               #Set this and ctp_revert_y_flag to 1 to flip x and y axis
+ctp_revert_y_flag = 0
+ctp_exchange_x_y_flag = 0 
+ctp_int_port = port:PA01<6><default><default><default>              #INT port settings
+ctp_wakeup = port:PA11<1><default><default><1>                      #Wakeup port settings
+ctp_io_port = port:PA12<0><default><default><default>               #IO Port Settings
+rst_port = port:PA06<1><default><default><default>                  #RST port settings
+
+[ctp_list_para]
+ctp_det_user = 1
+gt8xx = 1
+gt911 = 1
+gt911_ts = 1
+gt9xx_ts = 1
+gt9xxf_ts = 1
+gt818_ts = 1
+
+
+Next, make modules load on h3droid boot, example uses vi, but you can use nano or mcedit editors too. Choose option 11 to spawn shell then:
+
+vi /mnt/data/rc.local
+
+In vi editor you need enable insert text mode - press "i" or "INSERT" key on your keyboard and add those lines:
+
+modprobe gt9xx_ts
+modprobe gt9xxf_ts
+
+Next press "esc" twice to exit edit mode, next enter "ZZ" to save and exit. Configuration is done and you can reboot your system.
+
+Enjoy! Your touchscreen is working! =)
