@@ -165,7 +165,7 @@ OrangePi:          Goodix GT911:
 
 Additional information: https://linux-sunxi.org/Touchscreen
 
-Second stage - configure FEX (script.bin), please load you H3Droid to H3resc (long press on 'restart' in power menu) and choose "edit fex" mode. Next add/edit those lines to end of fex file:
+Second stage - configure FEX (script.bin), boot H3resc (long press on 'restart' in power menu) and choose "edit fex" mode. Next add/edit those lines to end of fex file:
 
 [ctp_para]  
 ctp_used = 1  
