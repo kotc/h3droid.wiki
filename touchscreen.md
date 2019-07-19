@@ -212,4 +212,6 @@ Next press "esc" twice to exit edit mode, next enter "ZZ" to save and exit. Conf
 Enjoy! Your touchscreen is working! =)
 
 # even more advanced way to make touchscreen work
-https://4pda.ru/forum/lofiversion/index.php?t871043-40.html
+https://4pda.ru/forum/lofiversion/index.php?t871043-40.html  
+gtranslated: https://translate.google.com/translate?hl=en&sl=auto&tl=en&u=https%3A%2F%2F4pda.ru%2Fforum%2Flofiversion%2Findex.php%3Ft871043-40.html  
+
