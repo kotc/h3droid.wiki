@@ -210,3 +210,6 @@ modprobe gt9xxf_ts
 Next press "esc" twice to exit edit mode, next enter "ZZ" to save and exit. Configuration is done and you can reboot your system.
 
 Enjoy! Your touchscreen is working! =)
+
+# even more advanced way to make touchscreen work
+https://4pda.ru/forum/lofiversion/index.php?t871043-40.html
